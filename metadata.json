@@ -1,0 +1,6 @@
+{
+  "name": "Toolexy Mining App",
+  "description": "A modern web application for core mining operations and data management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
